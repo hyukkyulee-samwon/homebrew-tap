@@ -1,6 +1,6 @@
 cask "nocap" do
-  version "1.2.4"
-  sha256 "9b0c10d55574dcf70699ddd2a97b746e994e4ddc70bbd733e0f6f64955100eef"
+  version "1.2.5"
+  sha256 "5900d98c04132dc4c5794d929c726df9ae6c2d91acb4caef2a7eb13d95b37183"
 
   url "https://github.com/hyukkyulee-samwon/nocap/releases/download/v#{version}/nocap-macos-arm64.zip"
   name "nocap"
@@ -11,6 +11,15 @@ cask "nocap" do
   depends_on arch: :arm64
 
   app "nocap.app"
+
+  uninstall quit: "local.nocap.app"
+
+  preflight do
+    system_command "/usr/bin/pkill",
+                   args: ["-f", "nocap-server"],
+                   must_succeed: false,
+                   sudo: false
+  end
 
   postflight do
     system_command "/usr/bin/xattr",
