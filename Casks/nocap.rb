@@ -1,6 +1,6 @@
 cask "nocap" do
-  version "1.2.14"
-  sha256 "126b1cf0c6aa99fbd07bceeed2d7cc4b27e7486c6fbcfd59889a1042228541bc"
+  version "1.2.15"
+  sha256 "460167e1ca268b4edf5d1e50f21f1cd8f6f39e5f6fc8f272117b59815b174f93"
 
   url "https://github.com/hyukkyulee-samwon/nocap/releases/download/v#{version}/nocap-macos-arm64.zip"
   name "nocap"
