@@ -1,10 +1,10 @@
 cask "nocap" do
-  version "1.6.2"
-  sha256 "3fe55039a4f45bff41cc70e0cd37e9f891656752f154ff151fdc053974e5fc44"
+  version "1.7.0"
+  sha256 "0ae5609d3adf7f4bec45de3eb92fdbf049832db3a33713ae560e42ddf5c317e3"
 
   url "https://github.com/hyukkyulee-samwon/nocap/releases/download/v#{version}/nocap-macos-arm64.zip"
   name "nocap"
-  desc "Local-first multi-account AI quota, Banked Reset expiry, and unified sessions app"
+  desc "Local-first multi-account AI quota, Banked Reset expiry, and automation app"
   homepage "https://github.com/hyukkyulee-samwon/nocap"
 
   depends_on macos: ">= :ventura"
